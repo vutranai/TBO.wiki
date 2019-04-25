@@ -3,3 +3,4 @@ Welcome to the TBO wiki!
 ---
   * [MVP list](https://github.com/vutran1412/TBO/wiki/mvp-list)
   * [Schema](https://github.com/vutran1412/TBO/wiki/schema)
+  * [Sample State](https://github.com/vutran1412/TBO/wiki/Sample-State)

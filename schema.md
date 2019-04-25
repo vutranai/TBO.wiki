@@ -27,7 +27,8 @@
 | year       | integer    | not null, indexed         |
 | length     | integer    | not null                  |
 | description| text       | not null                  |
-| uri        | string     | not null                  |
+| video_uri  | string     | not null                  |
+| photo_uri  | string     | not null                  |
 | created_at | datetime   | not null                  |
 | updated_at | datetime   | not null                  |
 * index on `title`, unique: true
@@ -48,7 +49,8 @@
 | rating      | string     | not null                  |
 | audio       | float      | not null                  |
 | video       | string     | not null                  |
-| uri         | string     | not null                  |
+| video_uri   | string     | not null                  |
+| photo_uri   | string     | not null                  |
 | created_at  | datetime   | not null                  |
 | updated_at  | datetime   | not null                  |
 * index on `title`, unique: true

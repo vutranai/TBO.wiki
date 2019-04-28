@@ -34,7 +34,6 @@
 * index on `title`, unique: true
 * index on `genre`
 * index on `year`
----
 ## `series`
 ---
 | column      |  data type | details                   |
@@ -56,6 +55,16 @@
 * index on `title`, unique: true
 * index on `season`
 * index on `episode`
+---
+## `episodes`
+---
+| column      | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, indexed              |
+| season_id   | integer   | not null, indexed, foreign key |
+| title       | string    | not null, indexed              |
+| description | text      | not null                       |
+| air_date    | date      | not null                       |
 ---
 ## `lists`
 ---

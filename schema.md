@@ -25,7 +25,7 @@
 | audio      | float      | not null                  |
 | video      | string     | not null                  |
 | year       | integer    | not null, indexed         |
-| length     | integer    | not null                  |
+| length     | time       | not null                  |
 | description| text       | not null                  |
 | video_uri  | string     | not null                  |
 | photo_uri  | string     | not null                  |
@@ -36,35 +36,46 @@
 * index on `year`
 ## `series`
 ---
-| column      |  data type | details                   |
-|-------------|------------|---------------------------|
-| id          | integer    | not null, primary key     |
-| title       | string     | not null, indexed, unique |
-| season      | integer    | not null, indexed         |
-| episode     | integer    | not null, indexed         |
-| airdate     | date       | not null                  |
-| length      | integer    | not null                  |
-| description | text       | not null                  |
-| rating      | string     | not null                  |
-| audio       | float      | not null                  |
-| video       | string     | not null                  |
-| video_uri   | string     | not null                  |
-| photo_uri   | string     | not null                  |
-| created_at  | datetime   | not null                  |
-| updated_at  | datetime   | not null                  |
+| column      |  data type | details                      |
+|-------------|------------|------------------------------|
+| id          | integer    | not null, indexed,primary key|
+| title       | string     | not null, indexed, unique    |
+| length      | integer    | not null                     |
+| description | text       | not null                     |
+| rating      | string     | not null                     |
+| audio       | float      | not null                     |
+| video       | string     | not null                     |
+| video_uri   | string     | not null                     |
+| photo_uri   | string     | not null                     |
+| created_at  | datetime   | not null                     |
+| updated_at  | datetime   | not null                     |
 * index on `title`, unique: true
-* index on `season`
-* index on `episode`
+---
+## `season`
+---
+| column    | data type | details                        |
+|-----------|-----------|--------------------------------|
+| id        | integer   | not null, indexed, primary key |
+| series_id | integer   | not null, indexed, foreign key |
+| created_at| datetime  | not null                       |
+| updated_at| datetime  | not null                       |
+* index on `series_id`, unique: true
+* `series_id` references series
 ---
 ## `episodes`
 ---
 | column      | data type | details                        |
 |-------------|-----------|--------------------------------|
-| id          | integer   | not null, indexed              |
+| id          | integer   | not null, indexed, primary key |
 | season_id   | integer   | not null, indexed, foreign key |
 | title       | string    | not null, indexed              |
 | description | text      | not null                       |
 | air_date    | date      | not null                       |
+| length      | time      | not null                       |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
+* index on `season_id`, unique: true
+* `season_id` references season
 ---
 ## `lists`
 ---

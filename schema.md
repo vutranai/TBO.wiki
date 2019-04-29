@@ -40,7 +40,6 @@
 |-------------|------------|------------------------------|
 | id          | integer    | not null, indexed,primary key|
 | title       | string     | not null, indexed, unique    |
-| length      | integer    | not null                     |
 | description | text       | not null                     |
 | rating      | string     | not null                     |
 | audio       | float      | not null                     |

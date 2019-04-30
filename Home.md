@@ -1,6 +1,7 @@
 Welcome to the TBO wiki!
 # TBO Design Documents
 ---
+  * [Live App](blank)
   * [MVP list](https://github.com/vutran1412/TBO/wiki/mvp-list)
   * [Schema](https://github.com/vutran1412/TBO/wiki/schema)
   * [DB Diagram](https://github.com/vutran1412/TBO/wiki/DB-Diagram)

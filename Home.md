@@ -1,7 +1,7 @@
 Welcome to the TBO wiki!
 # TBO Design Documents
 ---
-  * [Live App](blank)
+  * [Live App](https://trailer-box-office.herokuapp.com/)
   * [MVP list](https://github.com/vutran1412/TBO/wiki/mvp-list)
   * [Schema](https://github.com/vutran1412/TBO/wiki/schema)
   * [DB Diagram](https://github.com/vutran1412/TBO/wiki/DB-Diagram)
